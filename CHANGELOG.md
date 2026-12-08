@@ -1,5 +1,43 @@
 # Changelog
 
+## v5.1.1
+
+- **2026-12-07**:
+  - Support scaling the desktop interface and terminal text together.
+
+- **2026-12-06**:
+  - Let MCP clients check connection readiness and wait for post-connection actions before sending commands.
+  - Restore the current connection selection when the sidebar loses focus.
+
+- **2026-12-05**:
+  - Show a drag preview and highlighted drop targets in the connection tree. Drop on a connection to move into its folder, or use the root target.
+
+- **2026-12-03**:
+  - Recognize operating-system certificate authorities for desktop HTTPS connections, including managed certificates on Linux.
+
+- **2026-12-02**:
+  - Continue post-connection actions inside nested shells opened without a password prompt, such as Docker containers.
+
+- **2026-11-30**:
+  - Skip folders when navigating filtered connections with the up and down arrow keys.
+
+- **2026-11-29**:
+  - Mark connections with multiple hosts with a plus sign in the connection tree.
+
+- **2026-11-27**:
+  - Keep popped-out terminal windows in place and preserve search focus when opening or closing connection search.
+  - Send Ctrl+L to every terminal in a cluster to refresh their screens.
+
+- **2026-11-26**:
+  - Remember the last local folders selected for SSH file uploads and downloads, starting in the home folder by default.
+  - Allow SSH downloads to replace the selected local file and ask before replacing a remote file on upload. Hide upload data from the terminal.
+
+- **2026-11-25**:
+  - Display terminal connection-close times in the unambiguous YYYY-MM-DD HH:mm:ss format.
+
+- **2026-11-20**:
+  - Return MCP file-transfer requests immediately with a transfer ID, and let AI clients poll upload and download progress instead of timing out while a transfer runs.
+
 ## v5.1.0
 
 - **2026-11-18**:
