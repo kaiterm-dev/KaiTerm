@@ -1,5 +1,33 @@
 # Changelog
 
+## v5.1.2
+
+- **2026-12-22**:
+  - Close an SSH connection that finishes connecting after its tab, tunnel or file browser was already closed.
+  - Record a downloaded cloud revision only after the settings are stored on the device, so a failed save can no longer lead to older settings replacing newer ones in the cloud.
+  - Ask for the code shown in the browser to finish a passkey sign-in, so a passkey link sent to someone else cannot be used to sign in as them.
+  - Update OpenSSL in the macOS SSH library to 3.5.10.
+  - Stop AI and MCP commands from waiting forever when their session closes or another command replaces them.
+  - Keep accented and other multi-byte characters intact in SSH output read by AI and MCP.
+  - Keep the existing local file when a download fails, and skip remote names that would be saved outside the chosen folder.
+  - Try the next address of a host when a connection attempt times out, and stop a rare crash when a remote tunnel closes.
+  - Connect FTP passive transfers to the server itself, and keep the FTP session usable after a failed transfer.
+  - In the database console, accept a statement terminator typed inside a quote or comment as text, show control characters in results as escapes, and keep long results from ending the session.
+  - Hide credentials inside URLs, Basic authorization headers and prefixed variable names from AI providers.
+  - Export whole numbers for ports and timeouts in the connections CSV.
+  - Leave a tunnel stopped by hand stopped, and keep the selected connection after a refresh.
+  - Apply a typed MCP port once typing pauses, hide the MCP token in the displayed JSON, and remember that the MCP server is enabled when it cannot start.
+  - Keep a settings file that cannot be read as settings.json.unreadable instead of replacing it with defaults.
+  - On Linux, stop creating a new local encryption key when the keyring reports an error.
+  - Sign in with a recovery code by pressing Enter, and show settings changed by sync in an open Settings window.
+
+- **2026-12-10**:
+  - Update the bundled JetBrains Runtime to 25.0.5.1.
+  - Stop a multi-step action when one of its middle steps fails, and wait for its last command before reporting it finished.
+
+- **2026-12-08**:
+  - Avoid prematurely disconnecting SSH sessions when the computer wakes or the terminal reader resumes after a long pause.
+
 ## v5.1.1
 
 - **2026-12-07**:
