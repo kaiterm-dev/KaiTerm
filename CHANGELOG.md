@@ -1,5 +1,10 @@
 # Changelog
 
+## v6.0.0
+
+- **2026-12-24**:
+  - License the desktop app under the GNU General Public License version 3, show it in About with a link to the source code, and include the licenses of its bundled components in every package.
+
 ## v5.1.2
 
 - **2026-12-22**:
